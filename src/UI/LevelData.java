@@ -17,7 +17,7 @@ public class LevelData {
     }
 
     public static boolean isUnlocked(String pack, int level) {
-        return true;
+        return unlockedLevels.contains(pack + "_" + level);
     }
 
     public static void unlock(String pack, int level) {
